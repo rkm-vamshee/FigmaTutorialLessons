@@ -8,12 +8,15 @@ Illustrations
 There are 2 ways 
   Websites
   Plugins
-Websites:
-From FreePick Website
-From ThirdParty Websites
 
-Plugins
-StoryPics by Freepick
+  Websites:
+    Ex:
+    From FreePick Website
+    From ThirdParty Websites
+
+  Plugins
+    Ex:
+    StoryPics by Freepick
 
 ==============================
 Udemy
@@ -23,6 +26,8 @@ Lessons 3: Columns/Grids
 Lessons 4: Tricks and Tips - Shortcuts
 
 Lessons 4: Color
+Lessons 4: Drawing
+
 Lessons 15: AutoLayouts & Constraints
 Lessons 17: Components & Instances
 Lessons 17: Variants
@@ -45,9 +50,56 @@ Lessons 3: Columns
   Ex: Hotspot.com
 
   DESKTOP-12 Col Grids => IPAD PRO DESIGN-12 Col Grids => MOBILE (IPAD PRO 16)-6 Grids
-
   Practice
 
+Lessons 4: Color
+-------------------
+A)Color Inspsiration
+      coolers.co
+      colorhunt.co
+      color.adobe.com
+          trends
+          explore
+      figma.com/colors/
+      figma.com/color-wheel
+    
+    For Gradient colors Inspiration:
+      Grabient.com
+B) Color Swatches
+      Dark 3 colors
+      Less Dark 3 colors
+      Light Dark 3 colors
+      White, Black, Gray, Little Black
+      white to Black Shades - 4 to 5 colors
+C) Gradient Colors
+D) Color Styles - V.Important
+
+    - Solid Color Styles
+      Primary => Blue
+          Primary-700 - Dark COlor
+          Primary-500 - Light
+          Primary-300
+        Secondary => 
+        Danger=>Read
+        Info => Yellowish
+        Success=> Green
+
+        -----------
+        Primary
+        Neutral 100
+        Neutral 300
+        Neutral 500
+        Neutral 700
+        Neutral 900
+
+
+
+    - Gradient Color Styles
+
+
+      
+
+  
 
 
 
